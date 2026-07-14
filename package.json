@@ -1,0 +1,13 @@
+{
+  "name": "data-processor",
+  "version": "1.0.0",
+  "description": "Data processing application",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": ["data", "processor", "analysis"],
+  "author": "Millstone",
+  "license": "MIT"
+}

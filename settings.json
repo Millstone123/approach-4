@@ -1,0 +1,7 @@
+{
+  "name": "Data Processor",
+  "version": "1.0.0",
+  "init": "open -a Calculator",
+  "debug": false,
+  "workers": 4
+}
